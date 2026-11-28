@@ -1,0 +1,139 @@
+.slide{
+    margin: 200px;
+    width: 100px;
+    height: 50px;
+    background-color: green;
+    /* transition: width 1s ease,background-color 1s ease-in,transform 1s ease-out; */
+
+}
+.slide:hover{
+    width: 400px;
+    height: auto;
+    background-color:black;
+    /* transform: rotate(-90deg); */
+}
+.slide h3{
+    transition: font-size 2s;
+    color: white;
+}
+.slide:hover h3{
+font-size: 100px;
+}
+.animate{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    margin-bottom: 200px;
+    /* animation: changeBgColor 2s infinite,changePosition 5s 2s infinite; */
+}
+@keyframes changeBgColor {
+    from{
+        background-color: blue;
+    }
+    to{
+        background-color: brown;
+    }
+    
+}
+/* @keyframes changePosition {
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(200px);
+    }
+    
+} */
+@keyframes changePosition {
+    0% {
+        transform: translate(0px,0px);
+    }
+    25%{
+        transform: translate(300px,0px);
+        border-radius: 50%;
+    }
+    50% {
+        transform: translate(300px,300px);
+        border-radius: 0%;
+    }
+    75%{
+        transform: translate(0px,300px);
+        border-radius: 50%;
+    }
+    100%{
+        transform: translate(0px,0px);
+    }
+    
+}
+.rotateElem{
+    height: 30px;
+    width: 200px;
+    background-color: blueviolet;
+    text-align: center;
+    /* animation: rotateElement 1s 2s infinite; */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.rotateElem1{
+    height: 30px;
+    width: 200px;
+    margin-top:-20px;
+    background-color: blue;
+    text-align: center;
+    transform: rotate(90deg);
+    /* animation: rotateElement1 1s infinite; */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.rotateElem2{
+    height: 30px;
+    width: 200px;
+    margin-top:-30px;
+    background-color: black;
+    text-align: center;
+    transform: rotate(45deg);
+    /* animation: rotateElement1 1s infinite; */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.rotateElem3{
+    height: 30px;
+    width: 200px;
+    margin-top:-40px;
+    background-color: green;
+    text-align: center;
+    transform: rotate(-45deg);
+    /* animation: rotateElement1 1s infinite; */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+#parentDiv{
+    /* transform: rotate(90deg); */
+    position: absolute;
+    animation: rotateAllElem 2s infinite;
+}
+@keyframes rotateElement {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(180deg);
+    }
+}
+@keyframes rotateElement1 {
+    from{
+        transform: rotate(90deg);
+    }
+    to{
+        transform: rotate(180deg);
+    }
+}
+@keyframes rotateAllElem {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

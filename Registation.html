@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaf0f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            width: 350px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form id="studentForm">
+
+        <label>Student Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="text" id="email" placeholder="Enter your email">
+
+        <label>Mobile Number</label>
+        <input type="text" id="mobile" placeholder="Enter mobile number">
+
+        <label>Select Course</label>
+        <select id="course">
+            <option value="">-- Select Course --</option>
+            <option value="Java">Java</option>
+            <option value=".NET">.NET</option>
+            <option value="Python">Python</option>
+            <option value="Web Development">Web Development</option>
+        </select>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+<script>
+
+    document.getElementById("studentForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        // Get input values
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let mobile = document.getElementById("mobile").value.trim();
+        let course = document.getElementById("course").value;
+        let password = document.getElementById("password").value;
+
+        // Name validation
+        if (name === "") {
+            alert("Please enter student name");
+            return;
+        }
+
+        if (!/^[A-Za-z ]+$/.test(name)) {
+            alert("Name should contain only letters");
+            return;
+        }
+
+        // Email validation
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+            alert("Please enter a valid email address");
+            return;
+        }
+
+        // Mobile validation
+        if (!/^[6-9]\d{9}$/.test(mobile)) {
+            alert("Please enter a valid 10-digit mobile number");
+            return;
+        }
+
+        // Course validation
+        if (course === "") {
+            alert("Please select a course");
+            return;
+        }
+
+        // Password validation
+        if (password.length < 6) {
+            alert("Password must contain at least 6 characters");
+            return;
+        }
+
+        // Successful registration
+        alert("Student Data Inserted Successfully!");
+
+        // Reset form
+        document.getElementById("studentForm").reset();
+
+    });
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Div Practice</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f4f8;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        /* First Square */
+        .box1 {
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+            border: 3px solid blue;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle {
+            width: 90px;
+            height: 90px;
+            background-color: red;
+            border-radius: 50%;
+        }
+
+        /* Second Square */
+        .box2 {
+            width: 200px;
+            height: 200px;
+            background-color: white;
+
+            border: 8px dashed purple;
+        }
+
+        /* Third Square */
+        .box3 {
+            width: 200px;
+            height: 200px;
+            background-color: white;
+
+            border: 4px solid orange;
+            border-radius: 20px;
+            box-shadow: 5px 5px 15px gray;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Div and Border Practice</h1>
+
+    <div class="container">
+
+        <!-- First Square -->
+        <div class="box1">
+            <div class="circle"></div>
+        </div>
+
+        <!-- Second Square -->
+        <div class="box2"></div>
+
+        <!-- Third Square -->
+        <div class="box3"></div>
+
+    </div>
+
+</body>
+</html>

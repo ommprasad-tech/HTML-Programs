@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image and Shape Practice</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f4f8;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        /* First Box - Square Image */
+        .box1 {
+            width: 200px;
+            height: 200px;
+            border: 3px solid blue;
+        }
+
+        .box1 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Second Box - Circle inside Square */
+        .box2 {
+            width: 200px;
+            height: 200px;
+            border: 3px solid green;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            border-radius: 50%;
+        }
+
+        /* Third Box - Circular Image */
+        .box3 {
+            width: 200px;
+            height: 200px;
+            border: 3px solid purple;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box3 img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Image and Shape Practice</h1>
+
+    <div class="container">
+
+        <!-- First Box -->
+        <div class="box1">
+            <img src="C:\Users\ASUS\OneDrive\Desktop\Web tech\HTML-Programs\Image\hack.jpg" alt="Square Image">
+        </div>
+
+        <!-- Second Box -->
+        <div class="box2">
+            <div class="circle"></div>
+        </div>
+
+        <!-- Third Box -->
+        <div class="box3">
+            <img src="C:\Users\ASUS\OneDrive\Desktop\Web tech\HTML-Programs\Image\spiderman.jpg" alt="Circular Image">
+        </div>
+
+    </div>
+
+</body>
+</html>
